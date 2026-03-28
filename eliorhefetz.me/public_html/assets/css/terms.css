@@ -1,0 +1,149 @@
+.terms-page {
+    padding: 168px 24px 96px;
+    border-top: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.terms-page::before {
+    content: "";
+    position: absolute;
+    top: 92px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(240px, 42vw);
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(56, 189, 248, 0.04) 10%,
+        rgba(56, 189, 248, 0.98) 50%,
+        rgba(56, 189, 248, 0.04) 90%,
+        transparent 100%
+    );
+    pointer-events: none;
+    filter: blur(0.25px);
+    opacity: 0.98;
+    z-index: 1;
+}
+
+.terms-page .card {
+    position: relative;
+    z-index: 2;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 40px 36px;
+    background: var(--panel-bg);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.terms-page .title {
+    margin: 0 0 10px;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+    color: #fff;
+}
+
+.terms-page .terms-updated {
+    margin: 0 0 32px;
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.96rem;
+}
+
+.terms-page h2 {
+    margin: 34px 0 12px;
+    font-size: 1.45rem;
+    line-height: 1.3;
+    color: #fff;
+}
+
+.terms-page h3 {
+    margin: 24px 0 10px;
+    font-size: 1.08rem;
+    line-height: 1.35;
+    color: #fff;
+}
+
+.terms-page p,
+.terms-page li {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.85;
+}
+
+.terms-page p {
+    margin: 0 0 16px;
+}
+
+.terms-page ul {
+    margin: 0 0 20px;
+    padding-left: 22px;
+}
+
+.terms-page li {
+    margin-bottom: 10px;
+}
+
+.terms-page strong {
+    color: #fff;
+    font-weight: 700;
+}
+
+.terms-page a {
+    color: var(--accent);
+    text-decoration: none;
+    transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.terms-page a:hover,
+.terms-page a:focus-visible {
+    color: var(--accent-strong);
+    text-decoration: underline;
+}
+
+.terms-page .card > :first-child {
+    margin-top: 0;
+}
+
+.terms-page .card > :last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 720px) {
+    .terms-page {
+        padding: 128px 20px 32px;
+        min-height: 100dvh;
+    }
+
+    .terms-page::before {
+        top: 82px;
+        width: min(180px, 46vw);
+    }
+
+    .terms-page .card {
+        padding: 26px 20px;
+        border-radius: 20px;
+    }
+
+    .terms-page .title {
+        font-size: 2rem;
+    }
+
+    .terms-page h2 {
+        font-size: 1.28rem;
+        margin-top: 28px;
+    }
+
+    .terms-page h3 {
+        font-size: 1rem;
+    }
+
+    .terms-page p,
+    .terms-page li {
+        font-size: 0.96rem;
+        line-height: 1.75;
+    }
+}
